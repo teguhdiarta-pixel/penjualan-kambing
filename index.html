@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>PDP PUTRA SONJAYA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>TOKO KAMBING PDP PUTRA SONJAYA</h1>
+</header>
+
+<section class="menu" id="menu">
+    <div class="section-title">
+        <h2>Kambing <span>PDP PUTRA SONJAYA</span></h2>
+        <p>Pilihan kambing kurban terbaik, sehat, dan berkualitas!</p>
+    </div>
+
+    <div class="menu-container">
+
+        <div class="menu-item">
+            <img src="garut.jpeg" alt="Kambing 1">
+            <h3>Domba Garut</h3>
+            <p class="price">Rp 5.000.000</p>
+            <p class="status available">✔ Tersedia</p>
+        </div>
+
+        <div class="menu-item">
+            <img src="bibit.jpeg" alt="Kambing 2">
+            <h3>Kambing Bibit</h3>
+            <p class="price">Rp 1.500.000</p>
+            <p class="status available">✔ Tersedia</p>
+        </div>
+
+        <div class="menu-item">
+            <img src="kurban.jpeg" alt="Kambing 3">
+            <h3>Kambing Kurban</h3>
+            <p class="price">Rp 2.850.000</p>
+            <p class="status available">✔ Tersedia</p>
+        </div>
+
+        <div class="menu-item">
+            <img src="kubang.jpeg" alt="Kambing 4">
+            <h3>Kambing Kubang </h3>
+            <p class="price">Rp 4.000.000</p>
+            <p class="status available">✔ Tersedia</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ====================== FORM PEMESANAN ====================== -->
+<section class="form-section">
+    <h2>Form Pemesanan</h2>
+    <p>Silakan isi form di bawah. Kami akan menghubungi Anda secepatnya.</p>
+
+    <form action="mailto:owner@email.com" method="POST" enctype="text/plain" class="order-form">
+        
+        <label>Nama Lengkap</label>
+        <input type="text" name="Nama" required>
+
+        <label>Email</label>
+        <input type="email" name="Email" required>
+
+        <label>No. Telepon / WhatsApp</label>
+        <input type="text" name="Telepon" required>
+
+        <label>Pesan</label>
+        <textarea name="Pesan" rows="5" placeholder="Saya ingin memesan kambing..." required></textarea>
+
+        <button type="submit" class="btn">Kirim Pemesanan</button>
+    </form>
+</section>
+
+<!-- ============= FLOATING WHATSAPP BUTTON ============= -->
+<a href="https://wa.me/6281234567890" class="wa-float" target="_blank">
+    💬
+</a>
+
+</body>
+</html>
